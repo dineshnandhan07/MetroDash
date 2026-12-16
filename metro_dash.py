@@ -37,7 +37,6 @@ TRAIN = (80, 200, 220)
 CONE = (255, 130, 40)
 CONE_STRIPE = (250, 250, 250)
 SIGN = (230, 170, 60)
-RED = (235, 80, 85)
 
 SAVE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)),
                          "metrodash_highscore.json")
